@@ -125,8 +125,10 @@
 // }
 import React, { useEffect } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
+import { useI18n } from '../i18n/I18nProvider';
 
 export default function GlobalPremiumIntro({ mode = 'cinematic', onFinish }) {
+  const { t } = useI18n();
   const reduceMotion = useReducedMotion();
   const duration = reduceMotion ? 1.2 : 3.6;
 
@@ -163,7 +165,7 @@ export default function GlobalPremiumIntro({ mode = 'cinematic', onFinish }) {
           />
         </h1>
         <p className="text-sm font-light tracking-wide text-rose-50/80 sm:text-lg">
-          The best AI technology in the form of robots
+          {t.intro_tagline}
         </p>
         <div
           aria-hidden="true"

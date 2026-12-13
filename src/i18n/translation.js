@@ -1,5 +1,6 @@
 export const translations = {
   en: {
+    intro_tagline: 'The best AI technology in the form of robots',
     company: 'DevTech',
     home: 'Home',
     about: 'About',
@@ -162,6 +163,7 @@ export const translations = {
   //                           INDONESIA
   // ================================================================
   id: {
+    intro_tagline: 'Teknologi AI terbaik dalam wujud robot',
     company: 'DevTech',
     home: 'Beranda',
     about: 'Tentang',
