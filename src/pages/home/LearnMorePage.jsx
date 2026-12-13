@@ -108,7 +108,7 @@ export default function LearnMorePage() {
           </motion.div>
 
           <article className="md:flex-1 max-w-3xl prose prose-lg prose-neutral dark:prose-invert leading-relaxed">
-            <h1 className="mb-6 text-xl md:text-3xl tracking-tight border-b-4 border-primary pb-3 font-clash">
+            <h1 className="mb-6 font-clash text-xl tracking-tight md:text-3xl">
               {lmTitle}
             </h1>
 

@@ -4,14 +4,14 @@
       "title_id": "Kecerdasan Buatan (AI)",
       "header_learn_more": [
         {
-          "image": "https://images.unsplash.com/photo-1581090700227-1e37b190418e?auto=format&fit=crop&w=900&q=60",
+          "image": "/images/ai-detail-visitor.jpg",
           "title_en": "Visitor Management System",
           "title_id": "Sistem Manajemen Pengunjung",
           "desc_en": "A Visitor Management System is a digital tool that simplifies and secures the process of registering and tracking visitors in a facility.",
           "desc_id": "Sistem Manajemen Pengunjung adalah alat digital yang menyederhanakan dan mengamankan proses pendaftaran dan pelacakan pengunjung di suatu fasilitas."
         },
         {
-          "image": "https://images.unsplash.com/photo-1581092795360-8c6c0ef1f518?auto=format&fit=crop&w=900&q=60",
+          "image": "/images/ai-detail-security.jpg",
           "title_en": "Smart Security",
           "title_id": "Keamanan Cerdas",
           "desc_en": "Smart Security is an intelligent protection system that uses AI, automation, and real-time monitoring to enhance safety, detect threats, and respond quickly to potential risks.",
@@ -21,7 +21,7 @@
       "img": "/images/solution-ai.jpg",
       "learn_more_desc_en": "AI enables organizations to operationalize data, automate complex workflows, and unlock new business capabilities.",
       "desc_id": "Manfaatkan algoritma AI untuk mengotomatisasi tugas, memperoleh wawasan, dan mendorong inovasi.",
-      "learn_more_image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=60",
+      "learn_more_image": "/images/ai-detail-business.jpg",
       "title_en": "Artificial Intelligence (AI)",
       "learn_more_title_id": "Inovasi AI untuk Bisnis Modern",
       "team_learn_more": [
@@ -51,14 +51,14 @@
       "title_id": "Internet of Things (IoT)",
       "header_learn_more": [
         {
-          "image": "https://images.unsplash.com/photo-1527430253228-e93688616381?auto=format&fit=crop&w=900&q=60",
+          "image": "/images/iot-detail-connectivity.jpg",
           "title_en": "Device Connectivity",
           "title_id": "Konektivitas Perangkat",
           "desc_en": "Real-time communication among multiple devices.",
           "desc_id": "Komunikasi real-time antar perangkat."
         },
         {
-          "image": "https://images.unsplash.com/photo-1581092339767-847e0d972fdb?auto=format&fit=crop&w=900&q=60",
+          "image": "/images/iot-detail-automation.jpg",
           "title_en": "IoT Automation",
           "title_id": "Automasi IoT",
           "desc_en": "Automate business workflows using smart sensors.",
@@ -68,7 +68,7 @@
       "img": "/images/solution-iot.jpg",
       "learn_more_desc_en": "IoT connects devices, enabling automation, monitoring, and remote intelligence.",
       "desc_id": "Hubungkan dan kontrol perangkat melalui jaringan IoT untuk menciptakan lingkungan yang lebih cerdas.",
-      "learn_more_image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=60",
+      "learn_more_image": "/images/iot-detail-future.jpg",
       "title_en": "Internet of Things (IoT)",
       "learn_more_title_id": "Membangun Masa Depan dengan IoT",
       "team_learn_more": [
@@ -98,14 +98,14 @@
       "title_id": "Manajemen Perangkat Lunak",
       "header_learn_more": [
         {
-          "image": "/images/uploads/ai-dual-mode-intelligent-ptz-camera.png",
+          "image": "/images/software-detail-web.jpg",
           "title_en": "WEB DEVELOPMENT",
           "title_id": "WEB DEVELOPMENT",
           "desc_en": "We create custom technologies as simple as websites to complex internet applications to power your business.",
           "desc_id": "Kami menciptakan teknologi khusus, mulai dari yang sederhana seperti situs web hingga aplikasi internet yang kompleks untuk mendukung bisnis Anda."
         },
         {
-          "image": "/images/uploads/software-maintenance.png",
+          "image": "/images/software-detail-maintenance.jpg",
           "title_en": "SOFTWARE MAINTENANCE",
           "title_id": "PEMELIHARAAN PERANGKAT LUNAK",
           "desc_en": "We have vast development team than can maintain your current softwares and applications. Let us handle your software while you handle your business.",
@@ -116,13 +116,13 @@
           "title_id": "PENGEMBANGAN MOBILE",
           "desc_en": "Currently there are huge markets that are served in a mobile app-ecosystem.",
           "desc_id": "Saat ini ada pasar besar yang dilayani dalam ekosistem aplikasi seluler.",
-          "image": "/images/uploads/mobile_development.png"
+          "image": "/images/software-detail-mobile.jpg"
         }
       ],
       "img": "/images/solution-software.jpg",
       "learn_more_desc_en": "We believe a mobile where there will be more smartphones than computers. In the near future, there will huge markets that will become served in a mobile app-ecosystem.\n\nOur bread and butter, we create custom technologies as simple as websites to complex internet applications to power your business.\n\nWe have vast development team than can maintain your current softwares and applications. Let us handle your software while you handle your business.",
       "desc_id": "Kelola siklus hidup, pembaruan, dan distribusi perangkat lunak agar sistem tetap stabil dan efisien.",
-      "learn_more_image": "/images/uploads/software_server.jpg",
+      "learn_more_image": "/images/software-detail-service.jpg",
       "title_en": "Software Management",
       "learn_more_title_id": "Apa Yang Kami Lakukan Layanan Perangkat Lunak",
       "team_learn_more": [
@@ -201,14 +201,14 @@
       "title_id": "Sistem Rumah Pintar",
       "header_learn_more": [
         {
-          "image": "https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=900&q=60",
+          "image": "/images/smart-home-detail-lighting.jpg",
           "title_en": "Smart Lighting",
           "title_id": "Pencahayaan Pintar",
           "desc_en": "Automated lighting based on user behavior.",
           "desc_id": "Pencahayaan otomatis berdasarkan kebiasaan pengguna."
         },
         {
-          "image": "https://images.unsplash.com/photo-1567016539400-9f41bd1a676c?auto=format&fit=crop&w=900&q=60",
+          "image": "/images/smart-home-detail-security.jpg",
           "title_en": "Smart Security",
           "title_id": "Keamanan Pintar",
           "desc_en": "Monitoring and alert systems integrated into your home.",
@@ -218,7 +218,7 @@
       "img": "/images/solution-smart-home.jpg",
       "learn_more_desc_en": "Smart home systems enhance convenience, energy efficiency, and overall home safety.",
       "desc_id": "Integrasikan berbagai perangkat rumah ke dalam ekosistem pintar untuk keamanan, kenyamanan, dan efisiensi.",
-      "learn_more_image": "https://images.unsplash.com/photo-1580584126903-c17d41830450?auto=format&fit=crop&w=900&q=60",
+      "learn_more_image": "/images/smart-home-detail-living.jpg",
       "title_en": "Smart Home System",
       "learn_more_title_id": "Hidup Lebih Cerdas dengan Teknologi Rumah Pintar",
       "team_learn_more": [

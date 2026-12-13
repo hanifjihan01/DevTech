@@ -1,0 +1,137 @@
+.solution-page {
+  width: min(1600px, calc(100% - clamp(32px, 10vw, 160px)));
+  margin-inline: auto;
+  padding-block: clamp(48px, 6vw, 96px) 24px;
+}
+
+.solution-hero,
+.solution-contact {
+  border: 1px solid #49242d;
+  background: linear-gradient(135deg, #261419, #151415 70%);
+  color: #f5f2f3;
+}
+
+.solution-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 56px);
+  padding: clamp(22px, 4vw, 54px);
+  border-radius: 24px;
+}
+
+.solution-hero h1 {
+  font-size: clamp(2rem, 4vw, 3.75rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+.solution-hero p,
+.solution-card p {
+  color: #d1c8cb;
+  line-height: 1.65;
+}
+
+.solution-hero p {
+  margin-block: 20px 26px;
+  max-width: 46ch;
+  font-size: clamp(1rem, 1.4vw, 1.125rem);
+}
+
+.solution-hero img,
+.solution-card img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+.solution-hero img {
+  aspect-ratio: 3 / 2;
+  max-height: 460px;
+  border-radius: 16px;
+}
+
+.solution-benefits {
+  margin-top: clamp(56px, 7vw, 100px);
+}
+
+.solution-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 30px);
+  margin-top: 32px;
+}
+
+.solution-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #362a30;
+  border-radius: 18px;
+  background: #191719;
+  color: #f5f2f3;
+}
+
+.solution-card img {
+  aspect-ratio: 3 / 2;
+}
+
+.solution-card-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: clamp(18px, 2vw, 28px);
+}
+
+.solution-card p {
+  flex: 1;
+}
+
+.solution-button,
+.solution-product-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.solution-button {
+  border-radius: 10px;
+  background: linear-gradient(105deg, #bd192b, #c72248);
+  color: #fff;
+  padding: 12px 18px;
+}
+
+.solution-button:hover {
+  background: #a91b36;
+}
+
+.solution-product-link {
+  color: #ff9ca6;
+  font-size: 0.875rem;
+}
+
+.solution-product-link:hover {
+  text-decoration: underline;
+}
+
+.solution-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 40px;
+  padding: clamp(20px, 3vw, 36px);
+  border-radius: 18px;
+}
+
+@media (max-width: 767px) {
+  .solution-hero,
+  .solution-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
