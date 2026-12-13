@@ -1,0 +1,96 @@
+{
+  "title_en": "Success Stories",
+  "title_id": "Kisah Sukses",
+  "subtitle_en": "Illustrative scenarios for robotics, automation, and digital operations.",
+  "subtitle_id": "Skenario ilustratif untuk robotika, otomasi, dan operasional digital.",
+  "items": [
+    {
+      "uid": "f7a2dd7a-96e1-4fa8-a9af-b8ed772b1a10",
+      "id": 1,
+      "title_en": "Smart Retail Plaza",
+      "title_id": "Plaza Ritel Pintar",
+      "subtitle_en": "Occupancy and queue visibility for a retail plaza.",
+      "subtitle_id": "Pemantauan kepadatan dan antrean di plaza ritel.",
+      "description_en": "This DevTech concept illustrates how a retail team could monitor queues and busy zones using aggregated counts. A shared dashboard would help the team decide where to open another checkout or deploy floor staff.",
+      "description_id": "Konsep DevTech ini menggambarkan cara tim ritel memantau antrean dan zona ramai melalui hitungan agregat. Dasbor bersama membantu tim menentukan kapan perlu membuka kasir tambahan atau menempatkan staf di area tertentu.",
+      "image": "/images/story-retail-plaza.jpg"
+    },
+    {
+      "uid": "52c9acaf-0f7b-44fa-b9da-51c71f4e51b0",
+      "id": 2,
+      "title_en": "Smart Kitchen Monitoring",
+      "title_id": "Pemantauan Dapur Pintar",
+      "subtitle_en": "Operational alerts for a commercial kitchen.",
+      "subtitle_id": "Peringatan operasional untuk dapur komersial.",
+      "description_en": "This concept connects temperature sensors and cleaning checklists in one view. A shift supervisor could review alerts and record follow-up actions before handing the kitchen over to the next team.",
+      "description_id": "Konsep ini menyatukan sensor suhu dan daftar periksa kebersihan. Supervisor dapat meninjau peringatan dan mencatat tindak lanjut sebelum menyerahkan dapur kepada tim berikutnya.",
+      "image": "/images/story-smart-kitchen.jpg"
+    },
+    {
+      "uid": "0df356f8-50ac-4719-a77c-9f13ea479b5c",
+      "id": 3,
+      "title_en": "Smart Parking Guidance",
+      "title_id": "Panduan Parkir Pintar",
+      "subtitle_en": "Space availability and entrance monitoring.",
+      "subtitle_id": "Informasi ketersediaan ruang parkir dan pemantauan pintu masuk.",
+      "description_en": "This concept combines occupied-space counts with entry and exit events so operators can track capacity and point drivers toward available parking zones.",
+      "description_id": "Konsep ini menggabungkan hitungan ruang terisi dengan data kendaraan masuk dan keluar agar operator dapat memantau kapasitas dan mengarahkan pengemudi ke zona yang tersedia.",
+      "image": "/images/story-smart-parking.jpg"
+    },
+    {
+      "uid": "cd7bcf7a-32fd-4eee-9c17-42fa6c9511c7",
+      "id": 4,
+      "title_en": "Mall Operations Monitoring",
+      "title_id": "Pemantauan Operasional Pusat Belanja",
+      "subtitle_en": "A shared view of busy public areas.",
+      "subtitle_id": "Tampilan terpadu untuk area publik yang ramai.",
+      "description_en": "This concept brings occupancy data and equipment alerts into a shared operations view. Staff could identify crowding around entrances and prioritize checks on escalators or pedestrian routes.",
+      "description_id": "Konsep ini menampilkan data kepadatan dan peringatan peralatan dalam satu dasbor. Staf dapat mengenali keramaian di pintu masuk dan memprioritaskan pemeriksaan eskalator atau jalur pejalan kaki.",
+      "image": "/images/story-mall-surveillance.jpg"
+    },
+    {
+      "uid": "9ab667a6-6a00-4a06-8a0f-ec7ca3024523",
+      "id": 5,
+      "title_en": "Connected Campus Facilities",
+      "title_id": "Pengelolaan Fasilitas Kampus",
+      "subtitle_en": "Facility status and inspection routes in one view.",
+      "subtitle_id": "Status fasilitas dan rute inspeksi dalam satu tampilan.",
+      "description_en": "This concept coordinates routine checks across teaching buildings and shared spaces. Operators could assign inspection routes, review access alerts, and track follow-up tasks until completion.",
+      "description_id": "Konsep ini mengoordinasikan pemeriksaan rutin di gedung kelas dan ruang bersama. Operator dapat menetapkan rute inspeksi, meninjau peringatan akses, dan memantau tindak lanjut hingga selesai.",
+      "image": "/images/story-university-security.jpg"
+    },
+    {
+      "uid": "b3c7630f-75d3-4c45-8d38-d53a8a0dc2c6",
+      "id": 6,
+      "title_en": "Factory Condition Monitoring",
+      "title_id": "Pemantauan Kondisi Pabrik",
+      "subtitle_en": "Scheduled checks for equipment and production areas.",
+      "subtitle_id": "Pemeriksaan terjadwal untuk peralatan dan area produksi.",
+      "description_en": "This concept combines fixed sensors with a mobile inspection robot. During scheduled rounds, the robot could log thermal observations so maintenance teams can compare readings before deciding what to inspect in person.",
+      "description_id": "Konsep ini menggabungkan sensor tetap dengan robot inspeksi bergerak. Saat berkeliling sesuai jadwal, robot dapat mencatat pengamatan termal agar tim pemeliharaan bisa membandingkan hasil sebelum menentukan pemeriksaan langsung.",
+      "image": "/images/story-factory-monitoring.jpg"
+    },
+    {
+      "uid": "f98bdb89-2976-42e2-a318-9e8f62341d0c",
+      "id": 7,
+      "title_en": "Connected City Operations",
+      "title_id": "Operasional Kota Terhubung",
+      "subtitle_en": "Traffic and facility observations for city teams.",
+      "subtitle_id": "Pengamatan lalu lintas dan fasilitas untuk tim kota.",
+      "description_en": "This concept uses aggregate traffic counts and facility reports to highlight busy intersections and maintenance priorities. It gives operators a shared starting point for reviewing conditions across different areas.",
+      "description_id": "Konsep ini memakai hitungan lalu lintas agregat dan laporan fasilitas untuk menyoroti persimpangan ramai serta prioritas pemeliharaan. Operator mendapat gambaran bersama untuk meninjau kondisi di berbagai area.",
+      "image": "/images/story-smart-city.jpg"
+    },
+    {
+      "uid": "ebc016dc-cb6a-4a1d-9eed-45eb68d8f2f9",
+      "id": 8,
+      "title_en": "Retail Footfall Analysis",
+      "title_id": "Analisis Arus Pengunjung Toko",
+      "subtitle_en": "Aggregate movement patterns across the store.",
+      "subtitle_id": "Pola pergerakan agregat di area toko.",
+      "description_en": "This concept shows how a retailer could use zone-level footfall summaries to compare layouts and staffing plans. The focus is on movement patterns and peak periods, keeping the analysis useful for day-to-day store planning.",
+      "description_id": "Konsep ini menunjukkan cara peritel memakai ringkasan kunjungan per zona untuk membandingkan tata letak dan jadwal staf. Fokusnya pada pola pergerakan dan jam ramai untuk membantu perencanaan toko sehari-hari.",
+      "image": "/images/story-retail-footfall.jpg"
+    }
+  ]
+}

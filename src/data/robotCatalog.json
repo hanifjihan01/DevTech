@@ -1,0 +1,844 @@
+{
+  "main_categories": [
+    {
+      "id": "industrial",
+      "name_en": "Industrial Robotics",
+      "name_id": "Robotika Industri",
+      "sub_categories": [
+        {
+          "id": "atlas",
+          "name_en": "Warehouse Automation",
+          "name_id": "Otomasi Gudang",
+          "products": [
+            {
+              "id": "devtech-atlas",
+              "name_en": "DevTech Atlas M1 — Warehouse Transport Robot",
+              "name_id": "DevTech Atlas M1 — Robot Pengangkut Gudang",
+              "short_en": "Carries pallets between warehouse stations.",
+              "short_id": "Memindahkan palet antartitik di gudang.",
+              "desc_en": "A low-profile autonomous mobile robot for moving palletized inventory between receiving, storage, and packing stations.",
+              "desc_id": "Robot bergerak otonom berprofil rendah untuk memindahkan inventaris berpalet antara area penerimaan, penyimpanan, dan pengemasan.",
+              "image": "/images/robot-atlas.jpg",
+              "compatibility": [
+                "wifi",
+                "mqtt"
+              ],
+              "features_en": [
+                "Autonomous route planning",
+                "Pallet docking",
+                "Obstacle detection"
+              ],
+              "features_id": [
+                "Perencanaan rute otonom",
+                "Penyelarasan palet",
+                "Deteksi rintangan"
+              ],
+              "parameter_en": [
+                {
+                  "label": "Payload",
+                  "value": "350 kg"
+                },
+                {
+                  "label": "Runtime",
+                  "value": "8 h"
+                },
+                {
+                  "label": "Navigation",
+                  "value": "2D LiDAR + IMU"
+                }
+              ],
+              "parameter_id": [
+                {
+                  "label": "Kapasitas angkut",
+                  "value": "350 kg"
+                },
+                {
+                  "label": "Durasi operasi",
+                  "value": "8 h"
+                },
+                {
+                  "label": "Navigasi",
+                  "value": "2D LiDAR + IMU"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "forge",
+          "name_en": "Robotic Arms",
+          "name_id": "Lengan Robot",
+          "products": [
+            {
+              "id": "devtech-forge",
+              "name_en": "DevTech Forge A6 — Industrial Robot Arm",
+              "name_id": "DevTech Forge A6 — Lengan Robot Industri",
+              "short_en": "A six-axis arm for assembly and inspection.",
+              "short_id": "Lengan enam sumbu untuk perakitan dan inspeksi.",
+              "desc_en": "A compact six-axis robot arm concept for precision assembly, machine tending, and repeatable visual inspection.",
+              "desc_id": "Konsep lengan robot enam sumbu yang ringkas untuk perakitan presisi, pengoperasian mesin, dan inspeksi visual berulang.",
+              "image": "/images/robot-forge.jpg",
+              "compatibility": [
+                "mqtt"
+              ],
+              "features_en": [
+                "Six-axis motion",
+                "Interchangeable end tooling",
+                "Programmable work sequences"
+              ],
+              "features_id": [
+                "Gerak enam sumbu",
+                "Alat ujung yang dapat diganti",
+                "Urutan kerja terprogram"
+              ],
+              "parameter_en": [
+                {
+                  "label": "Payload",
+                  "value": "6 kg"
+                },
+                {
+                  "label": "Reach",
+                  "value": "920 mm"
+                },
+                {
+                  "label": "Axes",
+                  "value": "6"
+                }
+              ],
+              "parameter_id": [
+                {
+                  "label": "Kapasitas angkut",
+                  "value": "6 kg"
+                },
+                {
+                  "label": "Jangkauan",
+                  "value": "920 mm"
+                },
+                {
+                  "label": "Jumlah sumbu",
+                  "value": "6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pallet",
+          "name_en": "Palletizing",
+          "name_id": "Paletisasi",
+          "products": [
+            {
+              "id": "devtech-pallet",
+              "name_en": "DevTech Stack P2 — Palletizing Robot",
+              "name_id": "DevTech Stack P2 — Robot Paletisasi",
+              "short_en": "Stacks packed cartons into repeatable pallet patterns.",
+              "short_id": "Menyusun karton ke palet dengan pola yang konsisten.",
+              "desc_en": "A gantry robot concept for arranging boxed goods on pallets at the end of a packing line.",
+              "desc_id": "Konsep robot gantry untuk menyusun barang dalam karton ke palet di ujung lini pengemasan.",
+              "image": "/images/robot-pallet.jpg",
+              "compatibility": [
+                "mqtt"
+              ],
+              "features_en": [
+                "Programmable stack patterns",
+                "Carton alignment sensor",
+                "Interchangeable gripper"
+              ],
+              "features_id": [
+                "Pola susunan terprogram",
+                "Sensor penyelarasan karton",
+                "Pencengkeram yang dapat diganti"
+              ],
+              "parameter_en": [
+                {
+                  "label": "Payload",
+                  "value": "25 kg"
+                },
+                {
+                  "label": "Stack height",
+                  "value": "1,600 mm"
+                },
+                {
+                  "label": "Travel axes",
+                  "value": "3"
+                }
+              ],
+              "parameter_id": [
+                {
+                  "label": "Kapasitas angkat",
+                  "value": "25 kg"
+                },
+                {
+                  "label": "Tinggi susun",
+                  "value": "1,600 mm"
+                },
+                {
+                  "label": "Sumbu gerak",
+                  "value": "3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "weld",
+          "name_en": "Robotic Welding",
+          "name_id": "Pengelasan Robotik",
+          "products": [
+            {
+              "id": "devtech-weld",
+              "name_en": "DevTech Arc W4 — Welding Cell Robot",
+              "name_id": "DevTech Arc W4 — Robot Sel Las",
+              "short_en": "Performs repeatable welds in an enclosed cell.",
+              "short_id": "Melakukan pengelasan berulang di sel tertutup.",
+              "desc_en": "An articulated robot concept for repetitive welding inside a guarded production station with programmable work sequences.",
+              "desc_id": "Konsep robot artikulasi untuk pengelasan berulang di stasiun produksi berpelindung dengan urutan kerja terprogram.",
+              "image": "/images/robot-weld.jpg",
+              "compatibility": [
+                "mqtt"
+              ],
+              "features_en": [
+                "Programmable joint paths",
+                "Guarded production cell",
+                "Job presets"
+              ],
+              "features_id": [
+                "Lintasan sambungan terprogram",
+                "Sel produksi berpelindung",
+                "Prasetel pekerjaan"
+              ],
+              "parameter_en": [
+                {
+                  "label": "Arm reach",
+                  "value": "1,250 mm"
+                },
+                {
+                  "label": "Axes",
+                  "value": "6"
+                },
+                {
+                  "label": "Tool payload",
+                  "value": "8 kg"
+                }
+              ],
+              "parameter_id": [
+                {
+                  "label": "Jangkauan lengan",
+                  "value": "1,250 mm"
+                },
+                {
+                  "label": "Jumlah sumbu",
+                  "value": "6"
+                },
+                {
+                  "label": "Kapasitas beban alat",
+                  "value": "8 kg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sort",
+          "name_en": "Conveyor Sorting",
+          "name_id": "Penyortiran Konveyor",
+          "products": [
+            {
+              "id": "devtech-sort",
+              "name_en": "DevTech Delta D3 — Conveyor Sorting Robot",
+              "name_id": "DevTech Delta D3 — Robot Sortir Konveyor",
+              "short_en": "Sorts small items on a moving conveyor.",
+              "short_id": "Menyortir barang kecil di atas konveyor bergerak.",
+              "desc_en": "A high-speed delta robot concept for picking, grouping, and sorting lightweight items on a packing conveyor.",
+              "desc_id": "Konsep robot delta berkecepatan tinggi untuk mengambil, mengelompokkan, dan menyortir barang ringan di konveyor pengemasan.",
+              "image": "/images/robot-sort.jpg",
+              "compatibility": [
+                "mqtt"
+              ],
+              "features_en": [
+                "Conveyor tracking",
+                "Visual item detection",
+                "Quick-change pick head"
+              ],
+              "features_id": [
+                "Pelacakan konveyor",
+                "Deteksi barang secara visual",
+                "Kepala pengambil mudah diganti"
+              ],
+              "parameter_en": [
+                {
+                  "label": "Payload",
+                  "value": "2 kg"
+                },
+                {
+                  "label": "Working diameter",
+                  "value": "800 mm"
+                },
+                {
+                  "label": "Rated cycle",
+                  "value": "80 picks/min"
+                }
+              ],
+              "parameter_id": [
+                {
+                  "label": "Kapasitas angkat",
+                  "value": "2 kg"
+                },
+                {
+                  "label": "Diameter area kerja",
+                  "value": "800 mm"
+                },
+                {
+                  "label": "Siklus contoh",
+                  "value": "80 picks/min"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "service",
+      "name_en": "Service Robotics",
+      "name_id": "Robotika Layanan",
+      "sub_categories": [
+        {
+          "id": "relay",
+          "name_en": "Indoor Delivery",
+          "name_id": "Pengiriman Dalam Ruang",
+          "products": [
+            {
+              "id": "devtech-relay",
+              "name_en": "DevTech Relay S2 — Indoor Delivery Robot",
+              "name_id": "DevTech Relay S2 — Robot Pengantar Dalam Ruang",
+              "short_en": "Delivers documents and supplies indoors.",
+              "short_id": "Mengantar dokumen dan perlengkapan di dalam gedung.",
+              "desc_en": "An indoor delivery robot concept with a closed compartment for routine deliveries between office or hospitality stations.",
+              "desc_id": "Konsep robot pengantar dalam ruang dengan kompartemen tertutup untuk pengiriman rutin antartitik di kantor atau hotel.",
+              "image": "/images/robot-relay.jpg",
+              "compatibility": [
+                "wifi",
+                "bluetooth"
+              ],
+              "features_en": [
+                "Closed delivery compartment",
+                "Indoor mapping",
+                "Automatic charging dock"
+              ],
+              "features_id": [
+                "Kompartemen pengiriman tertutup",
+                "Pemetaan dalam ruang",
+                "Stasiun isi daya otomatis"
+              ],
+              "parameter_en": [
+                {
+                  "label": "Capacity",
+                  "value": "25 L"
+                },
+                {
+                  "label": "Payload",
+                  "value": "12 kg"
+                },
+                {
+                  "label": "Runtime",
+                  "value": "7 h"
+                }
+              ],
+              "parameter_id": [
+                {
+                  "label": "Kapasitas",
+                  "value": "25 L"
+                },
+                {
+                  "label": "Kapasitas angkut",
+                  "value": "12 kg"
+                },
+                {
+                  "label": "Durasi operasi",
+                  "value": "7 h"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "orbit",
+          "name_en": "Floor Cleaning",
+          "name_id": "Pembersihan Lantai",
+          "products": [
+            {
+              "id": "devtech-orbit",
+              "name_en": "DevTech Orbit C1 — Autonomous Floor Cleaner",
+              "name_id": "DevTech Orbit C1 — Robot Pembersih Lantai",
+              "short_en": "Cleans floors on programmed routes.",
+              "short_id": "Membersihkan lantai dengan rute terprogram.",
+              "desc_en": "An autonomous scrubber concept for routine cleaning of commercial lobbies and other large indoor areas.",
+              "desc_id": "Konsep robot penyikat lantai otonom untuk pembersihan rutin di lobi komersial dan area dalam ruang yang luas.",
+              "image": "/images/robot-orbit.jpg",
+              "compatibility": [
+                "wifi",
+                "bluetooth"
+              ],
+              "features_en": [
+                "Programmable cleaning zones",
+                "Water-level monitoring",
+                "Automatic return to dock"
+              ],
+              "features_id": [
+                "Zona pembersihan terprogram",
+                "Pemantauan level air",
+                "Kembali ke stasiun otomatis"
+              ],
+              "parameter_en": [
+                {
+                  "label": "Cleaning width",
+                  "value": "480 mm"
+                },
+                {
+                  "label": "Tank volume",
+                  "value": "18 L"
+                },
+                {
+                  "label": "Runtime",
+                  "value": "4 h"
+                }
+              ],
+              "parameter_id": [
+                {
+                  "label": "Lebar pembersihan",
+                  "value": "480 mm"
+                },
+                {
+                  "label": "Volume tangki",
+                  "value": "18 L"
+                },
+                {
+                  "label": "Durasi operasi",
+                  "value": "4 h"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "guide",
+          "name_en": "Visitor Guidance",
+          "name_id": "Panduan Pengunjung",
+          "products": [
+            {
+              "id": "devtech-guide",
+              "name_en": "DevTech Guide G2 — Visitor Guidance Robot",
+              "name_id": "DevTech Guide G2 — Robot Pemandu Pengunjung",
+              "short_en": "Guides visitors through public indoor spaces.",
+              "short_id": "Memandu pengunjung di ruang publik dalam gedung.",
+              "desc_en": "A visitor guidance robot concept with a touchscreen for browsing directions and following mapped routes across a building lobby.",
+              "desc_id": "Konsep robot pemandu dengan layar sentuh untuk mencari arah dan mengikuti rute yang dipetakan di lobi gedung.",
+              "image": "/images/robot-guide.jpg",
+              "compatibility": [
+                "wifi",
+                "bluetooth"
+              ],
+              "features_en": [
+                "Touchscreen directions",
+                "Indoor route guidance",
+                "Automatic docking"
+              ],
+              "features_id": [
+                "Petunjuk arah di layar sentuh",
+                "Panduan rute dalam gedung",
+                "Kembali otomatis ke stasiun"
+              ],
+              "parameter_en": [
+                {
+                  "label": "Display",
+                  "value": "15 in"
+                },
+                {
+                  "label": "Runtime",
+                  "value": "8 h"
+                },
+                {
+                  "label": "Maximum speed",
+                  "value": "1.0 m/s"
+                }
+              ],
+              "parameter_id": [
+                {
+                  "label": "Layar",
+                  "value": "15 in"
+                },
+                {
+                  "label": "Durasi operasi",
+                  "value": "8 h"
+                },
+                {
+                  "label": "Kecepatan maksimum",
+                  "value": "1.0 m/s"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "serve",
+          "name_en": "Tray Service",
+          "name_id": "Layanan Baki",
+          "products": [
+            {
+              "id": "devtech-serve",
+              "name_en": "DevTech Serve T3 — Tray Service Robot",
+              "name_id": "DevTech Serve T3 — Robot Pelayan Baki",
+              "short_en": "Carries trays between a service station and tables.",
+              "short_id": "Mengantar baki dari area layanan ke meja.",
+              "desc_en": "A tray delivery robot concept for assisting indoor food service with mapped stops and open shelves.",
+              "desc_id": "Konsep robot pengantar baki dengan rak terbuka dan titik pemberhentian terpetakan untuk membantu layanan makanan dalam ruangan.",
+              "image": "/images/robot-serve.jpg",
+              "compatibility": [
+                "wifi"
+              ],
+              "features_en": [
+                "Three open tray levels",
+                "Table stop presets",
+                "Obstacle detection"
+              ],
+              "features_id": [
+                "Tiga tingkat rak terbuka",
+                "Prasetel pemberhentian meja",
+                "Deteksi rintangan"
+              ],
+              "parameter_en": [
+                {
+                  "label": "Tray levels",
+                  "value": "3"
+                },
+                {
+                  "label": "Total payload",
+                  "value": "24 kg"
+                },
+                {
+                  "label": "Runtime",
+                  "value": "8 h"
+                }
+              ],
+              "parameter_id": [
+                {
+                  "label": "Tingkat rak",
+                  "value": "3"
+                },
+                {
+                  "label": "Kapasitas angkut total",
+                  "value": "24 kg"
+                },
+                {
+                  "label": "Durasi operasi",
+                  "value": "8 h"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grounds",
+          "name_en": "Groundskeeping",
+          "name_id": "Perawatan Taman",
+          "products": [
+            {
+              "id": "devtech-grounds",
+              "name_en": "DevTech Terrain L1 — Groundskeeping Robot",
+              "name_id": "DevTech Terrain L1 — Robot Perawatan Taman",
+              "short_en": "Mows managed lawns inside defined work zones.",
+              "short_id": "Memotong rumput di zona kerja yang ditentukan.",
+              "desc_en": "A compact autonomous mowing concept for maintenance of landscaped grounds with scheduled runs and defined mowing zones.",
+              "desc_id": "Konsep robot pemotong rumput otonom yang ringkas untuk merawat taman sesuai jadwal dan zona pemotongan.",
+              "image": "/images/robot-grounds.jpg",
+              "compatibility": [
+                "wifi",
+                "bluetooth"
+              ],
+              "features_en": [
+                "Scheduled mowing",
+                "Virtual zone boundaries",
+                "Rain detection"
+              ],
+              "features_id": [
+                "Pemotongan terjadwal",
+                "Batas zona virtual",
+                "Deteksi hujan"
+              ],
+              "parameter_en": [
+                {
+                  "label": "Cutting width",
+                  "value": "420 mm"
+                },
+                {
+                  "label": "Runtime",
+                  "value": "3 h"
+                },
+                {
+                  "label": "Rated slope",
+                  "value": "18°"
+                }
+              ],
+              "parameter_id": [
+                {
+                  "label": "Lebar pemotongan",
+                  "value": "420 mm"
+                },
+                {
+                  "label": "Durasi operasi",
+                  "value": "3 h"
+                },
+                {
+                  "label": "Kemiringan contoh",
+                  "value": "18°"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inspection",
+      "name_en": "Inspection Robotics",
+      "name_id": "Robotika Inspeksi",
+      "sub_categories": [
+        {
+          "id": "vista",
+          "name_en": "Facility Inspection",
+          "name_id": "Inspeksi Fasilitas",
+          "products": [
+            {
+              "id": "devtech-vista",
+              "name_en": "DevTech Vista R4 — Facility Inspection Rover",
+              "name_id": "DevTech Vista R4 — Robot Inspeksi Fasilitas",
+              "short_en": "Inspects equipment along scheduled routes.",
+              "short_id": "Memeriksa peralatan pada rute terjadwal.",
+              "desc_en": "A compact inspection rover concept for observing equipment, logging thermal readings, and reporting changes during regular facility rounds.",
+              "desc_id": "Konsep robot inspeksi ringkas untuk mengamati peralatan, mencatat pembacaan termal, dan melaporkan perubahan selama pemeriksaan rutin fasilitas.",
+              "image": "/images/robot-vista.jpg",
+              "compatibility": [
+                "wifi",
+                "mqtt"
+              ],
+              "features_en": [
+                "Visible and thermal imaging",
+                "Scheduled inspection routes",
+                "Inspection logs"
+              ],
+              "features_id": [
+                "Pencitraan visual dan termal",
+                "Jadwal rute inspeksi",
+                "Catatan pemeriksaan"
+              ],
+              "parameter_en": [
+                {
+                  "label": "Sensors",
+                  "value": "RGB + thermal"
+                },
+                {
+                  "label": "Runtime",
+                  "value": "6 h"
+                },
+                {
+                  "label": "Drive",
+                  "value": "4 wheels"
+                }
+              ],
+              "parameter_id": [
+                {
+                  "label": "Sensor",
+                  "value": "RGB + thermal"
+                },
+                {
+                  "label": "Durasi operasi",
+                  "value": "6 h"
+                },
+                {
+                  "label": "Penggerak",
+                  "value": "4 wheels"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pipe",
+          "name_en": "Pipe Inspection",
+          "name_id": "Inspeksi Pipa",
+          "products": [
+            {
+              "id": "devtech-pipe",
+              "name_en": "DevTech Pipe P4 — Pipe Inspection Crawler",
+              "name_id": "DevTech Pipe P4 — Robot Perayap Inspeksi Pipa",
+              "short_en": "Captures video inside utility pipes.",
+              "short_id": "Merekam kondisi bagian dalam pipa utilitas.",
+              "desc_en": "A tethered camera crawler concept for documenting the interior of large drainage and utility pipes.",
+              "desc_id": "Konsep robot perayap berkabel dengan kamera untuk mendokumentasikan bagian dalam pipa drainase dan utilitas berdiameter besar.",
+              "image": "/images/robot-pipe.jpg",
+              "compatibility": [
+                "wifi"
+              ],
+              "features_en": [
+                "Forward inspection camera",
+                "Adjustable inspection lighting",
+                "Distance logging"
+              ],
+              "features_id": [
+                "Kamera inspeksi depan",
+                "Pencahayaan yang dapat diatur",
+                "Pencatatan jarak"
+              ],
+              "parameter_en": [
+                {
+                  "label": "Minimum pipe diameter",
+                  "value": "300 mm"
+                },
+                {
+                  "label": "Tether length",
+                  "value": "60 m"
+                },
+                {
+                  "label": "Video resolution",
+                  "value": "1080p"
+                }
+              ],
+              "parameter_id": [
+                {
+                  "label": "Diameter minimum pipa",
+                  "value": "300 mm"
+                },
+                {
+                  "label": "Panjang kabel",
+                  "value": "60 m"
+                },
+                {
+                  "label": "Resolusi video",
+                  "value": "1080p"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "span",
+          "name_en": "Aerial Inspection",
+          "name_id": "Inspeksi Udara",
+          "products": [
+            {
+              "id": "devtech-span",
+              "name_en": "DevTech Span D4 — Aerial Inspection Drone",
+              "name_id": "DevTech Span D4 — Drone Inspeksi Udara",
+              "short_en": "Documents hard-to-reach structural surfaces.",
+              "short_id": "Mendokumentasikan permukaan struktur yang sulit dijangkau.",
+              "desc_en": "A civilian camera drone concept for visual surveys of bridges, roofs, and elevated structures from accessible viewpoints.",
+              "desc_id": "Konsep drone berkamera untuk survei visual sipil pada jembatan, atap, dan struktur tinggi dari sudut yang dapat dijangkau.",
+              "image": "/images/robot-span.jpg",
+              "compatibility": [
+                "wifi"
+              ],
+              "features_en": [
+                "Stabilized inspection camera",
+                "Image location logging",
+                "Preplanned survey route"
+              ],
+              "features_id": [
+                "Kamera inspeksi dengan stabilisasi",
+                "Pencatatan lokasi gambar",
+                "Rute survei terencana"
+              ],
+              "parameter_en": [
+                {
+                  "label": "Flight time",
+                  "value": "26 min"
+                },
+                {
+                  "label": "Camera",
+                  "value": "4K RGB"
+                },
+                {
+                  "label": "Takeoff weight",
+                  "value": "1.6 kg"
+                }
+              ],
+              "parameter_id": [
+                {
+                  "label": "Durasi terbang",
+                  "value": "26 min"
+                },
+                {
+                  "label": "Kamera",
+                  "value": "4K RGB"
+                },
+                {
+                  "label": "Bobot lepas landas",
+                  "value": "1.6 kg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rail",
+          "name_en": "Surface Inspection",
+          "name_id": "Inspeksi Permukaan",
+          "products": [
+            {
+              "id": "devtech-rail",
+              "name_en": "DevTech Climb U2 — Magnetic Wall Inspection Robot",
+              "name_id": "DevTech Climb U2 — Robot Magnetik Inspeksi Dinding",
+              "short_en": "Inspects vertical steel surfaces with an ultrasonic probe.",
+              "short_id": "Memeriksa permukaan baja vertikal dengan sensor ultrasonik.",
+              "desc_en": "A magnetic crawler concept for collecting inspection readings along the steel surfaces of tanks and industrial structures.",
+              "desc_id": "Konsep robot perayap magnetik untuk mencatat hasil inspeksi pada permukaan baja tangki dan struktur industri.",
+              "image": "/images/robot-rail.jpg",
+              "compatibility": [
+                "wifi",
+                "mqtt"
+              ],
+              "features_en": [
+                "Magnetic traction",
+                "Ultrasonic readout",
+                "Surface position logging"
+              ],
+              "features_id": [
+                "Traksi magnetik",
+                "Pembacaan ultrasonik",
+                "Pencatatan posisi permukaan"
+              ],
+              "parameter_en": [
+                {
+                  "label": "Surface material",
+                  "value": "Ferromagnetic steel"
+                },
+                {
+                  "label": "Travel speed",
+                  "value": "0.12 m/s"
+                },
+                {
+                  "label": "Runtime",
+                  "value": "2.5 h"
+                }
+              ],
+              "parameter_id": [
+                {
+                  "label": "Material permukaan",
+                  "value": "Ferromagnetic steel"
+                },
+                {
+                  "label": "Kecepatan gerak",
+                  "value": "0.12 m/s"
+                },
+                {
+                  "label": "Durasi operasi",
+                  "value": "2.5 h"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

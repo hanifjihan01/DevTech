@@ -1,0 +1,27 @@
+{
+  "en": {
+    "hero_title": "DevTech Partnership Principle",
+    "hero_subtitle": "DevTech Partnership",
+    "hero_desc": "DevTech focuses on partnerships for intelligent video, AI, and automation solutions.",
+
+    "principle_title": "Principles of Partnership",
+    "principle_subtitle": "Strong collaboration for global intelligent vision solutions.",
+    "about_title": "About DevTech",
+    "about_description": "DevTech explores how robotics and automation can make everyday work easier. Our concept catalog covers three areas: industrial robots for production and logistics, service robots for shared spaces, and inspection robots for equipment and facilities. Each model is designed around a specific job, from stacking cartons at the end of a packing line to delivering supplies across a building or recording the condition of a utility pipe. The catalog shows how the robot’s form, sensors, and controls can be adapted to the place it works and the people who use it.",
+    "identity_title": "What We Are",
+    "identity_description": "We are a technology brand focused on practical tools for the people who operate them. We start by asking what makes a task difficult today: carrying heavy loads, repeating the same route, or reaching equipment that is hard to inspect. That answer guides how the robot moves, what it senses, and which decisions stay with the operator. For example, a delivery robot needs predictable stops and clear status messages, while an inspection robot needs to capture readings that a technician can review afterward. The goal is to make each robot’s role clear from the first interaction."
+  },
+
+  "id": {
+    "hero_title": "Prinsip Kemitraan DevTech",
+    "hero_subtitle": "DevTech Partnership",
+    "hero_desc": "DevTech berfokus pada kemitraan untuk solusi video cerdas, AI, dan otomasi.",
+
+    "principle_title": "Prinsip Kemitraan",
+    "principle_subtitle": "Kolaborasi kuat untuk solusi intelligent vision global.",
+    "about_title": "Tentang DevTech",
+    "about_description": "DevTech mengeksplorasi cara robotika dan otomasi membantu pekerjaan sehari-hari. Katalog konsep kami mencakup tiga bidang: robot industri untuk produksi dan logistik, robot layanan untuk ruang publik, serta robot inspeksi untuk peralatan dan fasilitas. Setiap model dirancang untuk tugas tertentu, mulai dari menyusun karton di ujung lini pengemasan, mengantar perlengkapan di dalam gedung, hingga merekam kondisi bagian dalam pipa utilitas. Melalui katalog ini, kami menunjukkan bagaimana bentuk, sensor, dan kontrol robot bisa disesuaikan dengan lingkungan kerja dan kebutuhan penggunanya.",
+    "identity_title": "Siapa Kami",
+    "identity_description": "Kami adalah merek teknologi yang berfokus pada alat praktis bagi penggunanya. Kami mulai dengan melihat apa yang membuat suatu tugas sulit, misalnya membawa beban berat, mengulangi rute yang sama, atau menjangkau peralatan yang sulit diperiksa. Dari situ, kami menentukan cara robot bergerak, apa yang perlu dideteksi, dan keputusan apa yang tetap dipegang operator. Robot pengantar, misalnya, membutuhkan titik berhenti yang konsisten dan informasi status yang jelas. Robot inspeksi perlu mencatat hasil pengamatan agar teknisi bisa meninjaunya kembali. Tujuannya agar peran setiap robot mudah dipahami sejak pertama digunakan."
+  }
+}

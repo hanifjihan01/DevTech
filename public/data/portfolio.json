@@ -1,0 +1,199 @@
+{
+  "portfolio": [
+    {
+      "id": "b7a3d7f4-9c87-4b03-a2c3-1e8c631f8ca1",
+      "image": "/images/portfolio-smart-city.jpg",
+      "title_id": "Sistem Keamanan Kota",
+      "title_en": "Smart City Surveillance",
+      "desc_id": "Implementasi sistem kamera cerdas dengan analitik real-time untuk pengawasan kota.",
+      "desc_en": "Implementation of intelligent camera systems with real-time analytics for city monitoring.",
+      "highlights_id": [
+        "Analitik video real-time",
+        "Deteksi kendaraan & pejalan kaki",
+        "Monitoring pusat komando"
+      ],
+      "highlights_en": [
+        "Real-time video analytics",
+        "Vehicle & pedestrian detection",
+        "Central command monitoring"
+      ],
+      "gallery": [
+        { "image": "/images/uploads/customs_risk_management_platform.png" },
+        { "image": "/images/uploads/customs_risk_management_platform.png" },
+        { "image": "/images/uploads/document_recognition_terminal.png" },
+        { "image": "/images/uploads/anpr-all-in-one-machine.png" }
+      ]
+    },
+    {
+      "id": "c28de4be-48ec-4cd1-9d2f-1d5b1f99744d",
+      "image": "/images/portfolio-traffic.jpg",
+      "title_id": "Monitoring Lalu Lintas",
+      "title_en": "Traffic Monitoring System",
+      "desc_id": "Solusi manajemen lalu lintas terintegrasi dengan pelacakan kendaraan.",
+      "desc_en": "Integrated traffic management solution with vehicle tracking.",
+      "highlights_id": [
+        "Tracking kendaraan otomatis",
+        "Integrasi panel kontrol",
+        "Monitoring kepadatan lalu lintas"
+      ],
+      "highlights_en": [
+        "Automatic vehicle tracking",
+        "Control panel integration",
+        "Traffic density monitoring"
+      ],
+      "gallery": [
+        {
+          "image": "/images/uploads/0364d0b88b9ba218c4df3d103f872ff853b15b05.jpg"
+        },
+        {
+          "image": "/images/uploads/entry-lane-inspection-and-control-system.png"
+        },
+        { "image": "/images/uploads/e_gate_e108ai.png" }
+      ]
+    },
+    {
+      "id": "e4c98a91-0f44-41e7-98fa-0fbc8415e1f0",
+      "image": "/images/portfolio-enterprise.jpg",
+      "title_id": "Keamanan Perusahaan",
+      "title_en": "Enterprise Security",
+      "desc_id": "Sistem keamanan gedung dengan kontrol akses dan CCTV terpusat.",
+      "desc_en": "Building security system with access control and centralized CCTV.",
+      "highlights_id": [
+        "Akses pintu otomatis",
+        "Monitoring area sensitif",
+        "Integrasi multi-lantai"
+      ],
+      "highlights_en": [
+        "Automated door access",
+        "Sensitive area monitoring",
+        "Multi-floor integration"
+      ]
+    },
+    {
+      "id": "5c6f9cbe-92ac-4a4d-a487-4f76c4f72d0e",
+      "image": "/images/portfolio-retail.jpg",
+      "title_id": "Analitik Retail",
+      "title_en": "Retail Analytics",
+      "desc_id": "Penerapan sistem analitik pengunjung dan heatmap.",
+      "desc_en": "Deployment of visitor analytics and heatmap monitoring.",
+      "highlights_id": [
+        "Heatmap pengunjung",
+        "Analitik usia & gender",
+        "Optimasi area display"
+      ],
+      "highlights_en": [
+        "Customer heatmap",
+        "Age & gender analytics",
+        "Display area optimization"
+      ]
+    },
+    {
+      "id": "9d1d8ba8-6fd0-49e2-a01f-54d5808ebe34",
+      "image": "/images/portfolio-airport.jpg",
+      "title_id": "Keamanan Bandara",
+      "title_en": "Airport Security",
+      "desc_id": "Integrasi kamera dan kontrol akses untuk area bandara.",
+      "desc_en": "Camera and access control integration for airport security.",
+      "highlights_id": [
+        "CCTV terminal & gate",
+        "Sistem kontrol akses",
+        "Deteksi objek otomatis"
+      ],
+      "highlights_en": [
+        "Terminal & gate CCTV",
+        "Access control system",
+        "Automatic object detection"
+      ]
+    },
+    {
+      "id": "f3fcb0e1-b8f1-440a-9e04-1e9401e0efb2",
+      "image": "/images/portfolio-campus.jpg",
+      "title_id": "Sistem Kampus Aman",
+      "title_en": "Smart Campus Protection",
+      "desc_id": "Pemasangan CCTV cerdas dan sistem peringatan darurat.",
+      "desc_en": "Deployment of smart CCTV with emergency alert systems.",
+      "highlights_id": [
+        "Panic button kampus",
+        "CCTV area terbuka",
+        "Integrasi keamanan akademik"
+      ],
+      "highlights_en": [
+        "Campus panic button",
+        "Open-area CCTV",
+        "Academic security integration"
+      ]
+    },
+    {
+      "id": "a47bb1c3-9675-48db-9f29-52b4de2c540c",
+      "image": "/images/portfolio-factory.jpg",
+      "title_id": "Keamanan Pabrik",
+      "title_en": "Factory Surveillance",
+      "desc_id": "Pemantauan area produksi dan gudang dengan kamera termal.",
+      "desc_en": "Monitoring of production and warehouse areas using thermal cameras.",
+      "highlights_id": [
+        "Kamera termal suhu tinggi",
+        "Monitoring zona produksi",
+        "Deteksi kebakaran dini"
+      ],
+      "highlights_en": [
+        "High-temp thermal cameras",
+        "Production zone monitoring",
+        "Early fire detection"
+      ]
+    },
+    {
+      "id": "d0254590-421d-4abf-a4a3-fef56c6b306a",
+      "image": "/images/portfolio-harbor.jpg",
+      "title_id": "Pengawasan Pelabuhan",
+      "title_en": "Harbor Monitoring",
+      "desc_id": "Pengawasan dermaga dan lalu lintas kapal secara real-time.",
+      "desc_en": "Real-time dock and vessel traffic monitoring.",
+      "highlights_id": [
+        "Pelacakan kapal otomatis",
+        "Monitoring dermaga 24/7",
+        "Integrasi radar"
+      ],
+      "highlights_en": [
+        "Automated vessel tracking",
+        "24/7 dock monitoring",
+        "Radar integration"
+      ]
+    },
+    {
+      "id": "64ea70e4-2b15-49e1-9b85-0f8d6fa98ad4",
+      "image": "/images/portfolio-hospital.jpg",
+      "title_id": "Keamanan Rumah Sakit",
+      "title_en": "Hospital Security",
+      "desc_id": "Sistem pemantauan 24/7 untuk area kritis dan publik.",
+      "desc_en": "24/7 monitoring system for critical and public zones.",
+      "highlights_id": [
+        "CCTV ruang IGD",
+        "Pemantauan koridor publik",
+        "Integrasi data keamanan"
+      ],
+      "highlights_en": [
+        "ER room CCTV",
+        "Public corridor monitoring",
+        "Security data integration"
+      ]
+    },
+    {
+      "id": "7cf08923-ff84-4ee2-9acb-2c03be451f3f",
+      "image": "/images/portfolio-government.jpg",
+      "title_id": "Keamanan Gedung Pemerintah",
+      "title_en": "Government Building Security",
+      "desc_id": "Solusi keamanan terintegrasi dengan kamera AI.",
+      "desc_en": "Integrated security solution powered by AI cameras.",
+      "highlights_id": [
+        "AI face recognition",
+        "Zona akses terkontrol",
+        "Monitoring ruang rapat"
+      ],
+      "highlights_en": [
+        "AI face recognition",
+        "Controlled access zones",
+        "Meeting room monitoring"
+      ]
+    }
+  ]
+}
