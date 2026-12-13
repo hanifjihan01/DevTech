@@ -22,6 +22,7 @@ export default function PortfolioDetail() {
   }, []);
 
   useEffect(() => {
+    setMainImageIndex(0);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, [id]);
 
@@ -33,13 +34,11 @@ export default function PortfolioDetail() {
   const title = item[`title_${lang}`] || item.title_en;
   const desc = item[`desc_${lang}`] || item.desc_en;
 
-  const gallery =
-    item.gallery?.length > 0 ? item.gallery.map((g) => g.image) : [item.image];
+  const gallery = item.gallery?.length ? item.gallery : [{ image: item.image }];
 
   const highlights = lang === 'id' ? item.highlights_id : item.highlights_en;
 
-  // FIXED: main image changes with thumbnails
-  const mainImage = gallery[mainImageIndex];
+  const mainImage = gallery[mainImageIndex] || gallery[0];
 
   return (
     <div className="w-full min-h-screen">
@@ -103,17 +102,17 @@ export default function PortfolioDetail() {
           {/* LEFT: Main image + Thumbnails */}
           <div className="flex flex-col gap-6">
             {/* Main Image */}
-            <div className="rounded-2xl overflow-hidden shadow-2xl ring-1 ring-black/10">
-              <AnimatePresence mode="wait">
+            <div className="relative aspect-[3/2] overflow-hidden rounded-2xl bg-rose-950/10 shadow-xl ring-1 ring-rose-900/20 dark:bg-[#180b10] dark:ring-rose-900/40">
+              <AnimatePresence initial={false}>
                 <motion.img
-                  key={mainImage}
-                  src={mainImage}
-                  alt="portfolio main"
-                  className="w-full h-auto object-cover"
-                  initial={{ opacity: 0, scale: 0.95 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  exit={{ opacity: 0, scale: 0.95 }}
-                  transition={{ duration: 0.35 }}
+                  key={mainImage.image}
+                  src={mainImage.image}
+                  alt={mainImage[`alt_${lang}`] || title}
+                  className="absolute inset-0 h-full w-full object-contain"
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  exit={{ opacity: 0 }}
+                  transition={{ duration: 0.25 }}
                 />
               </AnimatePresence>
             </div>
@@ -121,10 +120,13 @@ export default function PortfolioDetail() {
             {/* Thumbnails */}
             {gallery.length > 1 && (
               <div className="flex gap-4 overflow-x-auto no-scrollbar py-1">
-                {gallery.map((img, idx) => {
+                {gallery.map((frame, idx) => {
                   const active = idx === mainImageIndex;
                   return (
                     <motion.button
+                      type="button"
+                      aria-pressed={active}
+                      aria-label={frame[`alt_${lang}`] || `${lang === 'id' ? 'Gambar' : 'Image'} ${idx + 1}`}
                       whileHover={{ scale: 1.05 }}
                       whileTap={{ scale: 0.97 }}
                       key={idx}
@@ -137,8 +139,8 @@ export default function PortfolioDetail() {
                       style={{ width: 80, height: 80 }}
                     >
                       <img
-                        src={img}
-                        alt={'Thumbnail ' + idx}
+                        src={frame.image}
+                        alt=""
                         className="w-full h-full object-cover"
                       />
                     </motion.button>

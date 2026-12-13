@@ -18,10 +18,26 @@
         "Central command monitoring"
       ],
       "gallery": [
-        { "image": "/images/uploads/customs_risk_management_platform.png" },
-        { "image": "/images/uploads/customs_risk_management_platform.png" },
-        { "image": "/images/uploads/document_recognition_terminal.png" },
-        { "image": "/images/uploads/anpr-all-in-one-machine.png" }
+        {
+          "image": "/images/smart-city-command.jpg",
+          "alt_en": "City operations center with live monitoring displays",
+          "alt_id": "Pusat operasi kota dengan layar pemantauan langsung"
+        },
+        {
+          "image": "/images/smart-city-crossing.jpg",
+          "alt_en": "Urban intersection with vehicle and pedestrian monitoring",
+          "alt_id": "Persimpangan kota dengan pemantauan kendaraan dan pejalan kaki"
+        },
+        {
+          "image": "/images/smart-city-street-camera.jpg",
+          "alt_en": "Street-mounted camera overlooking a city road",
+          "alt_id": "Kamera di tiang yang menghadap jalan kota"
+        },
+        {
+          "image": "/images/portfolio-smart-city.jpg",
+          "alt_en": "Smart city streetscape with a surveillance camera and red data accents",
+          "alt_id": "Suasana kota pintar dengan kamera pengawas dan aksen data merah"
+        }
       ]
     },
     {
@@ -43,12 +59,20 @@
       ],
       "gallery": [
         {
-          "image": "/images/uploads/0364d0b88b9ba218c4df3d103f872ff853b15b05.jpg"
+          "image": "/images/traffic-tracking.jpg",
+          "alt_en": "Vehicles moving through a multilane roadway with tracking accents",
+          "alt_id": "Kendaraan di jalan multilajur dengan aksen pelacakan"
         },
         {
-          "image": "/images/uploads/entry-lane-inspection-and-control-system.png"
+          "image": "/images/traffic-control.jpg",
+          "alt_en": "Traffic control desk with road camera feeds and a network map",
+          "alt_id": "Meja kendali lalu lintas dengan kamera jalan dan peta jaringan"
         },
-        { "image": "/images/uploads/e_gate_e108ai.png" }
+        {
+          "image": "/images/traffic-density.jpg",
+          "alt_en": "Aerial view of an interchange showing traffic density",
+          "alt_id": "Tampak udara simpang susun dengan visualisasi kepadatan lalu lintas"
+        }
       ]
     },
     {
