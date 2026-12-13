@@ -163,7 +163,7 @@ export default function GlobalPremiumIntro({ mode = 'cinematic', onFinish }) {
           />
         </h1>
         <p className="text-sm font-light tracking-wide text-rose-50/80 sm:text-lg">
-          Transforming Business Connectivity.
+          The best AI technology in the form of robots
         </p>
         <div
           aria-hidden="true"
